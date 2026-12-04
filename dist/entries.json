@@ -16744,6 +16744,32 @@
       "applicability_excerpt": "### When to reach for it - The agent runs across multiple sessions or invocations that must feel continuous to the person or system on the other end (support tooling, personal assistants, long-running coding agents)."
     },
     {
+      "id": "pat.17.agent-skills",
+      "name": "Agent Skills",
+      "slug": "agent-skills",
+      "family": "17-ai-agentic",
+      "kind": "pattern",
+      "maturity": "established",
+      "path": "patterns/17-ai-agentic/agent-skills.md",
+      "related": [
+        "model-context-protocol",
+        "code-execution-as-tool",
+        "code-mode",
+        "filesystem-based-agent-state",
+        "memory-compaction",
+        "token-budget",
+        "sub-agent-isolation",
+        "progressive-disclosure"
+      ],
+      "related_concepts": [],
+      "incompatible_with": [],
+      "incompatible_concepts": [],
+      "verified": "2026-12-04",
+      "last_reviewed": "2026-12-04",
+      "next_review_due": "2027-06-02",
+      "applicability_excerpt": "Reach for Agent Skills when the same procedure should be available to an agent across many tasks, the procedure is too long or too rarely used to live in the system prompt, and the host can read files or can inject a file's text on request."
+    },
+    {
       "id": "pat.17.agent-tracing",
       "name": "Agent Tracing",
       "slug": "agent-tracing",

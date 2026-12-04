@@ -680,6 +680,7 @@ This matrix tracks which patterns provide runnable code examples in each languag
 | [Agent Debate](../patterns/17-ai-agentic/agent-debate.md) | AI and Agentic |  |  | Yes |  |  | Yes |  |  | Yes |
 | [Agent Handoff](../patterns/17-ai-agentic/agent-handoff.md) | AI and Agentic |  |  | Yes |  |  | Yes |  |  | Yes |
 | [Agent Memory](../patterns/17-ai-agentic/agent-memory.md) | AI and Agentic |  |  | Yes |  |  | Yes | Yes |  |  |
+| [Agent Skills](../patterns/17-ai-agentic/agent-skills.md) | AI and Agentic |  |  | Yes |  |  | Yes |  |  | Yes |
 | [Agent Tracing](../patterns/17-ai-agentic/agent-tracing.md) | AI and Agentic |  |  | Yes |  |  | Yes |  |  | Yes |
 | [Agentic Blackboard](../patterns/17-ai-agentic/agentic-blackboard.md) | AI and Agentic |  |  | Yes |  |  | Yes |  |  | Yes |
 | [Agentic RAG](../patterns/17-ai-agentic/agentic-rag.md) | AI and Agentic |  |  | Yes |  |  | Yes |  |  | Yes |
@@ -1122,6 +1123,7 @@ These patterns contain runnable code examples written in Go:
 - [Agent Debate](../patterns/17-ai-agentic/agent-debate.md) (AI and Agentic)
 - [Agent Handoff](../patterns/17-ai-agentic/agent-handoff.md) (AI and Agentic)
 - [Agent Memory](../patterns/17-ai-agentic/agent-memory.md) (AI and Agentic)
+- [Agent Skills](../patterns/17-ai-agentic/agent-skills.md) (AI and Agentic)
 - [Agent Tracing](../patterns/17-ai-agentic/agent-tracing.md) (AI and Agentic)
 - [Agentic Blackboard](../patterns/17-ai-agentic/agentic-blackboard.md) (AI and Agentic)
 - [Agentic RAG](../patterns/17-ai-agentic/agentic-rag.md) (AI and Agentic)
@@ -2842,6 +2844,7 @@ These patterns contain runnable code examples written in Python:
 - [Agent Debate](../patterns/17-ai-agentic/agent-debate.md) (AI and Agentic)
 - [Agent Handoff](../patterns/17-ai-agentic/agent-handoff.md) (AI and Agentic)
 - [Agent Memory](../patterns/17-ai-agentic/agent-memory.md) (AI and Agentic)
+- [Agent Skills](../patterns/17-ai-agentic/agent-skills.md) (AI and Agentic)
 - [Agent Tracing](../patterns/17-ai-agentic/agent-tracing.md) (AI and Agentic)
 - [Agentic Blackboard](../patterns/17-ai-agentic/agentic-blackboard.md) (AI and Agentic)
 - [Agentic RAG](../patterns/17-ai-agentic/agentic-rag.md) (AI and Agentic)
@@ -4017,6 +4020,7 @@ These patterns have native features in Python that make the pattern unnecessary,
 
 - [Abstract Factory](../patterns/01-design-patterns-gof/abstract-factory.md) (Design Patterns (GoF))
 - [Adapter](../patterns/01-design-patterns-gof/adapter.md) (Design Patterns (GoF))
+- [Agent Skills](../patterns/17-ai-agentic/agent-skills.md) (AI and Agentic)
 - [Async Await](../patterns/09-concurrency/async-await.md) (Concurrency and Parallelism)
 - [Boat Anchor](../patterns/18-anti-patterns/boat-anchor.md) (Anti-Patterns)
 - [Builder](../patterns/01-design-patterns-gof/builder.md) (Design Patterns (GoF))
@@ -4729,6 +4733,7 @@ These patterns contain runnable code examples written in TypeScript:
 - [Advanced RAG](../patterns/17-ai-agentic/advanced-rag.md) (AI and Agentic)
 - [Agent Debate](../patterns/17-ai-agentic/agent-debate.md) (AI and Agentic)
 - [Agent Handoff](../patterns/17-ai-agentic/agent-handoff.md) (AI and Agentic)
+- [Agent Skills](../patterns/17-ai-agentic/agent-skills.md) (AI and Agentic)
 - [Agent Tracing](../patterns/17-ai-agentic/agent-tracing.md) (AI and Agentic)
 - [Agentic Blackboard](../patterns/17-ai-agentic/agentic-blackboard.md) (AI and Agentic)
 - [Agentic RAG](../patterns/17-ai-agentic/agentic-rag.md) (AI and Agentic)

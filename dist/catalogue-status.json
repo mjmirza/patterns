@@ -1,11 +1,11 @@
 {
   "generated_by": "tools/gen-catalogue-status.py",
-  "published_total": 890,
-  "target_total": 890,
+  "published_total": 891,
+  "target_total": 891,
   "families_total": 29,
   "families_complete": 29,
   "stale_entries": 0,
-  "references_checked": 5069,
+  "references_checked": 5074,
   "rows": [
     {
       "family": "01-design-patterns-gof",
@@ -226,12 +226,12 @@
       "family": "17-ai-agentic",
       "name": "AI and Agentic",
       "origin": "Papers and vendor engineering, 2023 to 2026",
-      "published": 65,
+      "published": 66,
       "planned": 0,
-      "target": 65,
+      "target": 66,
       "percent": 100.0,
       "maturity": {
-        "established": 46,
+        "established": 47,
         "emerging": 9,
         "canonical": 10
       }

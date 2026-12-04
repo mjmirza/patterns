@@ -2,7 +2,7 @@
 
 Origin. Papers and vendor engineering, 2023 to 2026
 
-65 entries, 496,661 words. Every entry carries all 18
+66 entries, 503,668 words. Every entry carries all 18
 dimensions from [the entry contract](../../docs/ENTRY-TEMPLATE.md).
 
 ## AI Agentic
@@ -10,6 +10,7 @@ dimensions from [the entry contract](../../docs/ENTRY-TEMPLATE.md).
 | Pattern | Maturity | Words | Intent |
 |---|---|---|---|
 | [Advanced RAG](advanced-rag.md) | established | 9,381 | Naive RAG treats "find the k nearest vectors to this query's embedding" as if it were the same question as "find the passages that actually let the model answer this question ... |
+| [Agent Skills](agent-skills.md) | established | 7,007 | A general-purpose agent can already read files, run commands, and call tools, and it still fails a task that depends on a local procedure nobody put in the prompt. |
 | [Agentic RAG](agentic-rag.md) | emerging | 10,230 | Naive RAG performs exactly one retrieval and exactly one generation per user turn, embed the query, fetch the top-k nearest chunks from a single index, paste them into the prompt ... |
 | [Chunking Strategies](chunking-strategies.md) | established | 7,105 | A large language model has a finite context limit, and even models with very large limits charge per token and lose retrieval accuracy on needles buried deep in a long context, a ... |
 | [Code Execution as Tool](code-execution-as-tool.md) | established | 9,287 | An LLM agent that can only call tools one at a time, through a fixed function-calling schema, hits a specific wall as soon as a task needs more than a handful of steps chained ... |
